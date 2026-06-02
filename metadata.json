@@ -1,0 +1,8 @@
+{
+  "name": "Remix: المرشد الشامل للأدوية والحالات في الجزائر",
+  "description": "كتاب طبي إلكتروني وتفاعلي للأدوية والحالات المرضية الشائعة في السوق الدوائي الجزائري مع بروتوكولات الاستشارة الصيدلانية",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
